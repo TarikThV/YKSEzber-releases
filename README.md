@@ -17,17 +17,17 @@ TYT ve AYT için biyoloji, kimya, fizik ve matematikte **6.400’den fazla hazı
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="gorseller/ezber.png" width="240" alt="Cevabı hatırla, ne kadar zorlandığını seç. Kartın ne zaman döneceği düğmenin altında yazar."><br><b>Ezber kartı</b><br><sub>Cevabı hatırla, ne kadar zorlandığını seç. Kartın ne zaman döneceği düğmenin altında yazar.</sub></td>
-    <td align="center" width="33%"><img src="gorseller/coktan.png" width="240" alt="Beş şıklı, ÖSYM tarzı sorular. Grafikli ve şekilli sorular da var; cevaptan sonra açıklaması gelir."><br><b>Çoktan seçmeli</b><br><sub>Beş şıklı, ÖSYM tarzı sorular. Grafikli ve şekilli sorular da var; cevaptan sonra açıklaması gelir.</sub></td>
-    <td align="center" width="33%"><img src="gorseller/bosluk.png" width="240" alt="Eksik kavramı kendin yaz. “difuzyon” da “difüzyon” da, “2” de “iki” de doğru sayılır."><br><b>Boşluk doldurma</b><br><sub>Eksik kavramı kendin yaz. “difuzyon” da “difüzyon” da, “2” de “iki” de doğru sayılır.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/ezber.png" width="240" alt="Cevabı hatırla, ne kadar zorlandığını seç. Kartın ne zaman döneceği düğmenin altında yazar."><br><b>Ezber kartı</b><br><sub>Cevabı hatırla, ne kadar zorlandığını seç. Kartın ne zaman döneceği düğmenin altında yazar.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/coktan.png" width="240" alt="Beş şıklı, ÖSYM tarzı sorular. Grafikli ve şekilli sorular da var; cevaptan sonra açıklaması gelir."><br><b>Çoktan seçmeli</b><br><sub>Beş şıklı, ÖSYM tarzı sorular. Grafikli ve şekilli sorular da var; cevaptan sonra açıklaması gelir.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/bosluk.png" width="240" alt="Eksik kavramı kendin yaz. “difuzyon” da “difüzyon” da, “2” de “iki” de doğru sayılır."><br><b>Boşluk doldurma</b><br><sub>Eksik kavramı kendin yaz. “difuzyon” da “difüzyon” da, “2” de “iki” de doğru sayılır.</sub></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="gorseller/bulmaca.png" width="240" alt="Konunun kavramlarından her seferinde yeniden kurulan bulmaca. Takılırsan harf ya da kelime açabilirsin."><br><b>Bulmaca</b><br><sub>Konunun kavramlarından her seferinde yeniden kurulan bulmaca. Takılırsan harf ya da kelime açabilirsin.</sub></td>
-    <td align="center" width="33%"><img src="gorseller/eslestir.png" width="240" alt="Terimleri tanımlarıyla eşleştir, seri yap, kendi rekorunu kır."><br><b>Eşleştir</b><br><sub>Terimleri tanımlarıyla eşleştir, seri yap, kendi rekorunu kır.</sub></td>
-    <td align="center" width="33%"><img src="gorseller/yanlislar.png" width="240" alt="Son 7 günde takıldığın kartlar tek yerde. Üst üste iki kez bilince kart listeden çıkar."><br><b>Yanlışlarım turu</b><br><sub>Son 7 günde takıldığın kartlar tek yerde. Üst üste iki kez bilince kart listeden çıkar.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/bulmaca.png" width="240" alt="Konunun kavramlarından her seferinde yeniden kurulan bulmaca. Takılırsan harf ya da kelime açabilirsin."><br><b>Bulmaca</b><br><sub>Konunun kavramlarından her seferinde yeniden kurulan bulmaca. Takılırsan harf ya da kelime açabilirsin.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/eslestir.png" width="240" alt="Terimleri tanımlarıyla eşleştir, seri yap, kendi rekorunu kır."><br><b>Eşleştir</b><br><sub>Terimleri tanımlarıyla eşleştir, seri yap, kendi rekorunu kır.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/yanlislar.png" width="240" alt="Son 7 günde takıldığın kartlar tek yerde. Üst üste iki kez bilince kart listeden çıkar."><br><b>Yanlışlarım turu</b><br><sub>Son 7 günde takıldığın kartlar tek yerde. Üst üste iki kez bilince kart listeden çıkar.</sub></td>
   </tr>
 </table>
 
@@ -39,9 +39,9 @@ TYT ve AYT için biyoloji, kimya, fizik ve matematikte **6.400’den fazla hazı
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="gorseller/ana.png" width="240" alt="Kaç kartın var, kaç gündür aksatmadın, YKS’ye kaç gün kaldı: hepsi ilk ekranda."><br><b>Bugünün planı</b><br><sub>Kaç kartın var, kaç gündür aksatmadın, YKS’ye kaç gün kaldı: hepsi ilk ekranda.</sub></td>
-    <td align="center" width="33%"><img src="gorseller/istatistik.png" width="240" alt="Öğrendiğin kartlar, önündeki haftanın yükü ve son 17 haftanın çalışma takvimi."><br><b>İstatistik</b><br><sub>Öğrendiğin kartlar, önündeki haftanın yükü ve son 17 haftanın çalışma takvimi.</sub></td>
-    <td align="center" width="33%"><img src="gorseller/ana-koyu.png" width="240" alt="Telefonun koyu temadaysa uygulama da ona uyar."><br><b>Koyu tema</b><br><sub>Telefonun koyu temadaysa uygulama da ona uyar.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/ana.png" width="240" alt="Kaç kartın var, kaç gündür aksatmadın, YKS’ye kaç gün kaldı: hepsi ilk ekranda."><br><b>Bugünün planı</b><br><sub>Kaç kartın var, kaç gündür aksatmadın, YKS’ye kaç gün kaldı: hepsi ilk ekranda.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/istatistik.png" width="240" alt="Öğrendiğin kartlar, önündeki haftanın yükü ve son 17 haftanın çalışma takvimi."><br><b>İstatistik</b><br><sub>Öğrendiğin kartlar, önündeki haftanın yükü ve son 17 haftanın çalışma takvimi.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/ana-koyu.png" width="240" alt="Telefonun koyu temadaysa uygulama da ona uyar."><br><b>Koyu tema</b><br><sub>Telefonun koyu temadaysa uygulama da ona uyar.</sub></td>
   </tr>
 </table>
 
