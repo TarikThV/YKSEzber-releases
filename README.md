@@ -26,14 +26,14 @@ TYT ve AYT için biyoloji, kimya, fizik ve matematikte **6.400’den fazla hazı
 <table>
   <tr>
     <td align="center" valign="top" width="33%"><img src="gorseller/bulmaca.png" width="240" alt="Konunun kavramlarından her seferinde yeniden kurulan bulmaca. Takılırsan harf ya da kelime açabilirsin."><br><b>Bulmaca</b><br><sub>Konunun kavramlarından her seferinde yeniden kurulan bulmaca. Takılırsan harf ya da kelime açabilirsin.</sub></td>
-    <td align="center" valign="top" width="33%"><img src="gorseller/eslestir.png" width="240" alt="Terimleri tanımlarıyla eşleştir, seri yap, kendi rekorunu kır."><br><b>Eşleştir</b><br><sub>Terimleri tanımlarıyla eşleştir, seri yap, kendi rekorunu kır.</sub></td>
+    <td align="center" valign="top" width="33%"><img src="gorseller/eslestir.png" width="240" alt="Terimleri tanımlarıyla eşleştir, art arda doğru bil, kendi rekorunu kır."><br><b>Eşleştir</b><br><sub>Terimleri tanımlarıyla eşleştir, art arda doğru bil, kendi rekorunu kır.</sub></td>
     <td align="center" valign="top" width="33%"><img src="gorseller/yanlislar.png" width="240" alt="Son 7 günde takıldığın kartlar tek yerde. Üst üste iki kez bilince kart listeden çıkar."><br><b>Yanlışlarım turu</b><br><sub>Son 7 günde takıldığın kartlar tek yerde. Üst üste iki kez bilince kart listeden çıkar.</sub></td>
   </tr>
 </table>
 
 <p align="center"><img src="gorseller/modlar.gif" width="260" alt="Alt çubuktan modlar arasında geçiş"></p>
 
-> Bulmaca ve Eşleştir için hazır içerik henüz yayımlanmadı; ekran görüntülerindeki örnekler gösterim amaçlıdır. Bu iki modu kendi paketinle hemen kullanabilirsin.
+> Bulmaca ve Eşleştir için hazır içerik henüz yayımlanmadı; ekran görüntülerindeki örnekler gösterim amaçlıdır. İstersen kelimelerini kendin yazıp bu iki modda hemen çalışabilirsin: [nasıl yapılır](#kendi-paketini-yap).
 
 ## Ne kadar yol aldığını gör
 
@@ -46,8 +46,8 @@ TYT ve AYT için biyoloji, kimya, fizik ve matematikte **6.400’den fazla hazı
 </table>
 
 - **YKS geri sayımı** yalnız gün saymaz: bu hızla yeni kartların hangi gün biteceğini, yetişmiyorsa günde kaç kart gerektiğini de söyler.
-- **Hatırlatmalar** o günkü durumuna göre yazılır ve seni doğrudan çalışacağın derse götürür. Serin varken o gün hiç çalışmadıysan akşam bir kez daha dürter. Ayarlar’dan açılır, saatini sen seçersin.
-- **Her ders ayrı ilerler.** TYT ve AYT ayrı sekmelerdedir; her birinin kendi sayacı, serisi ve istatistiği vardır.
+- **Hatırlatmalar** o günkü durumuna göre yazılır ve seni doğrudan çalışacağın derse götürür. Dün çalışıp bugün henüz başlamadıysan, serin (üst üste çalıştığın gün sayısı) sıfırlanmasın diye akşam bir kez daha dürter. Ayarlar’dan açılır, saatini sen seçersin.
+- **Her ders ayrı ilerler.** TYT ve AYT ayrı sekmelerdedir; her birinin kart sayısı, aksatmadan çalıştığın gün sayısı ve istatistiği ayrı tutulur.
 
 ## Küçük ama işe yarayan şeyler
 
@@ -56,7 +56,7 @@ TYT ve AYT için biyoloji, kimya, fizik ve matematikte **6.400’den fazla hazı
 - Boşluk doldurmada cevabın doğru olduğu hâlde yanlış sayıldıysa **Doğru say** de, devam et.
 - Günlük yeni kart ve tekrar sayısını, kartların ne sıklıkla döneceğini her çalışma biçimi için ayrı ayarla.
 - Çoktan seçmelide şıkların yeri değişir; cevabı değil harfini ezberlemezsin.
-- Paketleri silmeden devre dışı bırakabilir, birkaçını tek dosyada dışa aktarıp arkadaşına gönderebilirsin.
+- Kartlar ve sorular **paket** denen dosyalarla gelir. Çalışmak istemediğin paketi silmeden kapatabilir, birkaçını tek dosyada toplayıp arkadaşına gönderebilirsin.
 
 ## Kurulum
 
@@ -68,7 +68,7 @@ TYT ve AYT için biyoloji, kimya, fizik ve matematikte **6.400’den fazla hazı
 
 ## Hazır içerik
 
-İstediğin paketi aşağıdan telefonuna indir, sonra uygulamada **☰ → Paketler → Paket yükle** ile seç. Birden çok dosyayı aynı anda seçebilirsin.
+Her paket, bir dersin kartlarını ya da sorularını içeren tek bir dosyadır. İstediğini aşağıdan telefonuna indir, sonra uygulamada **☰ → Paketler → Paket yükle** ile seç. Birden çok dosyayı aynı anda seçebilirsin.
 
 **Ders kitabı paketleri** (9–12. sınıf MEB ders kitaplarından)
 
